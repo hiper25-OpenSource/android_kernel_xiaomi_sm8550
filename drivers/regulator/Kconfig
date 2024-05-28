@@ -1579,6 +1579,16 @@ config I2C_RETRY
         help
           This help control I2C retry functions
 
+config REGULATOR_WL2868C
+	tristate "Fairchild WL2868C Regulator"
+	depends on I2C && (OF || COMPILE_TEST)
+	select REGMAP_I2C
+	help
+		This driver supports Fairchild (WILL Semiconductor) WL2868C
+		regulator. The regulator is a programmable power management IC
+		(PMIC), it is controlled by I2C and provides one BUCK, one BOOST
+		and four LDO outputs.
+
 config REGULATOR_WL2866D
 	tristate "Xiaomi WL2866D regulator Driver"
 	help
