@@ -2,7 +2,7 @@ load("@bazel_skylib//rules:copy_file.bzl", "copy_file")
 load("@bazel_skylib//rules:write_file.bzl", "write_file")
 load("@rules_pkg//pkg:install.bzl", "pkg_install")
 load("@rules_pkg//pkg:mappings.bzl", "pkg_files", "strip_prefix")
-load("//build:msm_kernel_extensions.bzl", "define_extras", "export_init_boot_prebuilt", "get_vendor_ramdisk_binaries")
+load(":kleaf-scripts/msm_kernel_extensions.bzl", "define_extras", "export_init_boot_prebuilt", "get_vendor_ramdisk_binaries")
 load("//build/kernel/kleaf:hermetic_tools.bzl", "hermetic_genrule")
 load(
     "//build/kernel/kleaf:kernel.bzl",
@@ -362,7 +362,7 @@ def define_typical_android_build(
             } | perf_kwargs,
             "consolidate": {
                 "config_fragment": consolidate_config,
-                "base_kernel": "//soc-repo:kernel_aarch64_consolidate",
+                "base_kernel": ":kernel_aarch64_consolidate",
                 "ddk_config_deps": [common_info],
                 "implicit_config_fragment": perf_config,
             } | consolidate_kwargs,

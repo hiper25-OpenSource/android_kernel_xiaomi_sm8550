@@ -1,6 +1,6 @@
 load("@rules_pkg//pkg:install.bzl", "pkg_install")
 load("@rules_pkg//pkg:mappings.bzl", "pkg_files", "strip_prefix")
-load("//build:msm_kernel_extensions.bzl", "get_signed_abl")
+load(":kleaf-scripts/msm_kernel_extensions.bzl", "get_signed_abl")
 load(":kleaf-scripts/msm_common.bzl", "get_out_dir")
 
 def define_abl_dist(stem, msm_target, variant):

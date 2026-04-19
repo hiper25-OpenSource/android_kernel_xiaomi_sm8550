@@ -1,6 +1,6 @@
 load("@rules_pkg//pkg:install.bzl", "pkg_install")
 load("@rules_pkg//pkg:mappings.bzl", "pkg_files", "strip_prefix")
-load("//build:msm_kernel_extensions.bzl", "define_extras", "get_vendor_ramdisk_binaries")
+load(":kleaf-scripts/msm_kernel_extensions.bzl", "define_extras", "get_vendor_ramdisk_binaries")
 load("//build/kernel/kleaf:hermetic_tools.bzl", "hermetic_genrule")
 load(
     "//build/kernel/kleaf:kernel.bzl",
@@ -218,12 +218,12 @@ def define_typical_le_build(
         configs = {
             "defconfig": {
                 "config_fragment": config,
-                "base_kernel": "//soc-repo:{}_kernel_aarch64_le".format(name),
+                "base_kernel": ":{}_kernel_aarch64_le".format(name),
                 "ddk_config_deps": [common_info],
             } | perf_kwargs,
             "debug-defconfig": {
                 "config_fragment": debug_config,
-                "base_kernel": "//soc-repo:{}_kernel_aarch64_le_debug".format(name),
+                "base_kernel": ":{}_kernel_aarch64_le_debug".format(name),
                 "ddk_config_deps": [common_info],
                 "implicit_config_fragment": config,
             } | debug_kwargs,

@@ -1,7 +1,7 @@
 load("@rules_pkg//pkg:install.bzl", "pkg_install")
 load("@rules_pkg//pkg:mappings.bzl", "pkg_files", "strip_prefix")
 load(
-    "//build:msm_kernel_extensions.bzl",
+    ":kleaf-scripts/msm_kernel_extensions.bzl",
     "define_extras",
     "get_dtb_list",
     "get_dtbo_list",
@@ -13,7 +13,7 @@ load(":kleaf-scripts/image_opts.bzl", "vm_image_opts")
 load(":qcom_modules.bzl", "registry")
 
 def define_make_vm_dtb_img(target, dtb_list, page_size):
-    compiled_dtbs = ["//soc-repo:{}_dtb_build/{}".format(target, t) for t in dtb_list]
+    compiled_dtbs = [":{}_dtb_build/{}".format(target, t) for t in dtb_list]
     dtb_cmd = "compiled_dtb_list=\"{}\"\n".format(" ".join(["$(location {})".format(d) for d in compiled_dtbs]))
     dtb_cmd += """
       set +x
@@ -66,7 +66,7 @@ def define_single_autogvmlv_build(
         define_qcom_dtbs(
             stem = name,
             target = dtb_target,
-            defconfig = "//soc-repo:arch/arm64/configs/generic_auto_defconfig",
+            defconfig = ":arch/arm64/configs/generic_auto_defconfig",
         )
 
     hermetic_genrule(
@@ -174,13 +174,13 @@ def define_typical_autogvmlv_build(
         configs = {
             "debug-defconfig": {
                 "config_fragment": debug_config,
-                "base_kernel": "//soc-repo:kernel_aarch64_autogvmlv_debug",
+                "base_kernel": ":kernel_aarch64_autogvmlv_debug",
                 "ddk_config_deps": [common_info],
                 "implicit_config_fragment": config,
             } | debug_kwargs,
             "defconfig": {
                 "config_fragment": config,
-                "base_kernel": "//soc-repo:kernel_aarch64_autogvmlv",
+                "base_kernel": ":kernel_aarch64_autogvmlv",
                 "ddk_config_deps": [common_info],
             } | config_kwargs,
         },

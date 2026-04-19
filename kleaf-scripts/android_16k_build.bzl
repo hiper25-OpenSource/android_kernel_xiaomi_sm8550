@@ -83,7 +83,7 @@ def define_typical_16k_android_build(
             } | perf_kwargs,
             "consolidate": {
                 "config_fragment": consolidate_config,
-                "base_kernel": "//soc-repo:kernel_aarch64_consolidate_16k",
+                "base_kernel": ":kernel_aarch64_consolidate_16k",
             } | consolidate_kwargs,
         },
         dtb_target = name,

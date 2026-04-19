@@ -1,7 +1,7 @@
 load("@rules_pkg//pkg:install.bzl", "pkg_install")
 load("@rules_pkg//pkg:mappings.bzl", "pkg_attributes", "pkg_files", "strip_prefix")
 load(
-    "//build:msm_kernel_extensions.bzl",
+    ":kleaf-scripts/msm_kernel_extensions.bzl",
     "define_extras",
     "get_dtb_list",
     "get_dtbo_list",
@@ -217,13 +217,13 @@ def define_typical_vm_build(
         debug_kwargs = dict()
 
     if base_kernel == None:
-        base_kernel = "//soc-repo:kernel_aarch64_qtvm"
+        base_kernel = ":kernel_aarch64_qtvm"
     if base_debug_kernel == None:
-        base_debug_kernel = "//soc-repo:kernel_aarch64_qtvm_debug"
+        base_debug_kernel = ":kernel_aarch64_qtvm_debug"
     if base_kernel_defconfig == None:
-        base_kernel_defconfig = "//soc-repo:arch/arm64/configs/generic_vm_defconfig"
+        base_kernel_defconfig = ":arch/arm64/configs/generic_vm_defconfig"
     if base_debug_kernel_defconfig == None:
-        base_debug_kernel_defconfig = "//soc-repo:arch/arm64/configs/generic_vm_debug.fragment"
+        base_debug_kernel_defconfig = ":arch/arm64/configs/generic_vm_debug.fragment"
 
     # See b/370450569#comment34
     common_info = "{}_common_info".format(name)

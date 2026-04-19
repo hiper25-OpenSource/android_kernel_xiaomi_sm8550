@@ -1,4 +1,4 @@
-load("//build:msm_kernel_extensions.bzl", "define_bootsys_image")
+load(":kleaf-scripts/msm_kernel_extensions.bzl", "define_bootsys_image")
 load("//build/kernel/kleaf:kernel.bzl", "kernel_abi", "kernel_module_group")
 load(":configs/canoe_consolidate.bzl", "canoe_consolidate_config")
 load(":configs/canoe_perf.bzl", "canoe_perf_config")
