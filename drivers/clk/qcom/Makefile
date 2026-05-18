@@ -169,6 +169,7 @@ obj-$(CONFIG_SM_GPUCC_KHAJE) += gpucc-khaje.o
 obj-$(CONFIG_SM_GPUCC_MALABAR) += gpucc-malabar.o
 
 obj-$(CONFIG_SM_GPUCC_SUN) += gpucc-sun.o
+obj-$(CONFIG_SM_GPUCC_KALAMA) += gpucc-kalama.o
 
 obj-$(CONFIG_SM_LPASS_AUDIOCC_6115) += lpassaoncc-sm6115.o
 
