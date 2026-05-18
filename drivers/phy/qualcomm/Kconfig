@@ -86,6 +86,15 @@ config PHY_QCOM_UFS_V4_YUPIK
 	  This is required to enable UFS on Yupik chipset.
 	  To compile this driver as a module, choose M here.
 
+config PHY_QCOM_UFS_V4_KALAMA
+	tristate "Qualcomm Technologies, Inc. UFS Kalama Phy Driver"
+	depends on PHY_QCOM_UFS
+	help
+	  This configuration option adds support for the UFS
+	  PHY present on QCOM Kalama chipsets.
+	  This is required to enable UFS on Kalama chipset.
+	  To compile this driver as a module, choose M here.
+
 config PHY_QCOM_UFS_V4_WAIPIO
 	tristate "Qualcomm Technologies, Inc. UFS Waipio Phy Driver"
 	depends on PHY_QCOM_UFS
