@@ -1153,4 +1153,13 @@ config SM_GPUCC_KALAMA
 	  Say Y if you want to support graphics devices and functionality such as
 	  3D games.
 
+config SM_TCSRCC_KALAMA
+	tristate "KALAMA TCSR Clock Controller"
+	depends on SM_GCC_KALAMA
+	help
+	  Support for the TCSR clock controller on Qualcomm Technologies, Inc
+	  KALAMA devices.
+	  Say Y if you want to support miscellaneous top-level clocks
+	  such as for the PHY references.
+
 endif

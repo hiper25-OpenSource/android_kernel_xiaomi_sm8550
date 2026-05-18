@@ -184,6 +184,7 @@ obj-$(CONFIG_SM_TCSRCC_CANOE) += tcsrcc-canoe.o
 obj-$(CONFIG_SM_TCSRCC_CHORA) += tcsrcc-chora.o
 
 obj-$(CONFIG_SM_TCSRCC_SUN) += tcsrcc-sun.o
+obj-$(CONFIG_SM_TCSRCC_KALAMA) += tcsrcc-kalama.o
 
 obj-$(CONFIG_SM_VIDEOCC_8350) += videocc-sm8350.o
 
