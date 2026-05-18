@@ -113,6 +113,7 @@ obj-$(CONFIG_SM_DEBUGCC_KHAJE) += debugcc-khaje.o
 obj-$(CONFIG_SM_DEBUGCC_MALABAR) += debugcc-malabar.o
 
 obj-$(CONFIG_SM_DEBUGCC_SUN) += debugcc-sun.o
+obj-$(CONFIG_SM_DEBUGCC_KALAMA) += debugcc-kalama.o
 
 obj-$(CONFIG_SM_DISPCC_4450) += dispcc-sm4450.o
 
