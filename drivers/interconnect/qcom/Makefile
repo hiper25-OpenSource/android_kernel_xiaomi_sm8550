@@ -54,6 +54,9 @@ qnoc-monaco-objs += monaco.o
 obj-$(CONFIG_INTERCONNECT_QCOM_SUN) += qnoc-sun.o
 qnoc-sun-objs += sun.o
 
+obj-$(CONFIG_INTERCONNECT_QCOM_KALAMA) += qnoc-kalama.o
+qnoc-kalama-objs += kalama.o
+
 obj-$(CONFIG_INTERCONNECT_QCOM_VIENNA) += qnoc-vienna.o
 qnoc-vienna-objs += vienna.o
 
