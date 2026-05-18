@@ -15,6 +15,7 @@ obj-$(CONFIG_PINCTRL_QCOM_SPMI_PMIC) += pinctrl-spmi-mpp.o
 obj-$(CONFIG_PINCTRL_RAVELIN) += pinctrl-ravelin.o
 
 obj-$(CONFIG_PINCTRL_SUN) += pinctrl-sun.o
+obj-$(CONFIG_PINCTRL_KALAMA) += pinctrl-kalama.o
 
 obj-$(CONFIG_PINCTRL_VIENNA) += pinctrl-vienna.o
 
