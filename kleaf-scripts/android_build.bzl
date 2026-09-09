@@ -279,6 +279,8 @@ EOF
         )
         dist_data.extend(["{}_vendor_dlkm_module_unprotectedlist".format(stem)])
 
+    dist_data.extend(define_techpack_modules(stem, name, variant))
+
     pkg_files(
         name = stem + "_dist_files",
         srcs = dist_data,
@@ -293,8 +295,6 @@ EOF
     )
 
     define_dtc_dist(stem, name, variant)
-
-    define_techpack_modules(stem, name, variant)
 
     define_extras(stem)
 
