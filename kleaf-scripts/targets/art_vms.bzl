@@ -24,7 +24,7 @@ def define_art_vms():
             stem = name,
             target = vm_target,
         )
-        vm_dtbs = ["//qcom/opensource/devicetree:{}_dt_files".format(vm_target)]
+        vm_dtbs = ["//vendor/xiaomi/sm8550-devicetrees:{}_dt_files".format(vm_target)]
 
         native.genrule(
             name = "{}_qtvm_dtbo".format(name),

@@ -1,6 +1,6 @@
 load("@bazel_skylib//rules:write_file.bzl", "write_file")
 load("//build/kernel/kleaf:kernel.bzl", "dtb_image", "dtbo_image")
-load("//soc-repo/arch/arm64/boot/dts/vendor:qcom/platform_map.bzl", "get_dtbo_ids", "get_dtbo_list")
+load("//vendor/xiaomi/sm8550-devicetrees:qcom/platform_map.bzl", "get_dtbo_ids", "get_dtbo_list")
 load(":kleaf-scripts/techpack_dtbs.bzl", "define_techpack_dtbs")
 
 def define_qcom_dtbs(
@@ -30,13 +30,13 @@ def define_qcom_dtbs(
 
     dtbo_image(
         name = "{}_dtbo_image".format(stem),
-        srcs = ["//qcom/opensource/devicetree:{}_dtbos".format(target)],
+        srcs = ["//vendor/xiaomi/sm8550-devicetrees:{}_dtbos".format(target)],
         config_file = ":{}_dtbo_config".format(stem),
     )
 
     dtb_image(
         name = "{}_dtb_image".format(stem),
-        srcs = ["//qcom/opensource/devicetree:{}_dtb_bins".format(target)],
+        srcs = ["//vendor/xiaomi/sm8550-devicetrees:{}_dtb_bins".format(target)],
         out = "{}/dtb.img".format(stem),
     )
 

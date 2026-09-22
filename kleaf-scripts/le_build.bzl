@@ -44,7 +44,7 @@ def define_single_le_build(
             target = dtb_target,
             defconfig = ":arch/arm64/configs/generic_le_defconfig",
         )
-        dtb_bins = ["//qcom/opensource/devicetree:{}_dt_files".format(dtb_target)]
+        dtb_bins = ["//vendor/xiaomi/sm8550-devicetrees:{}_dt_files".format(dtb_target)]
         dist_data = ["{}_dtb_image".format(stem), "{}_dtbo_image".format(stem)]
     else:
         dtb_list = None

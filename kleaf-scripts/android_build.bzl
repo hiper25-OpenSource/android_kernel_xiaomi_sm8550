@@ -73,7 +73,7 @@ def define_single_android_build(
             target = dtb_target,
         )
         dist_data = ["{}_dtb_image".format(stem), "{}_dtbo_image".format(stem)]
-        dtb_bins = ["//qcom/opensource/devicetree:{}_dt_files".format(dtb_target)]
+        dtb_bins = ["//vendor/xiaomi/sm8550-devicetrees:{}_dt_files".format(dtb_target)]
 
     consolidate_bootconfig = ["androidboot.first_stage_console=1", "androidboot.hardware=qcom_kp", "androidboot.serialconsole=1"]
 

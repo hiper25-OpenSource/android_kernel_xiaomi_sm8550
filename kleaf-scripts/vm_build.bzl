@@ -66,7 +66,7 @@ def define_single_vm_build(
             target = dtb_target,
         )
         dist_data = [":{}_dtb_image".format(name), ":{}_dtbo_image".format(name)]
-        dtb_bins = ["//qcom/opensource/devicetree:{}_dt_files".format(dtb_target)]
+        dtb_bins = ["//vendor/xiaomi/sm8550-devicetrees:{}_dt_files".format(dtb_target)]
 
     hermetic_genrule(
         name = name + "_modules_metadata_files_group",

@@ -312,7 +312,7 @@ devicetree_library(
     hdrs = [":sr_dt-bindings"],
     includes = ["include"],
     visibility = [
-        "//qcom/opensource/devicetree:__pkg__",
+        "//vendor/xiaomi/sm8550-devicetrees:__pkg__",
     ],
 )
 
