@@ -16,6 +16,7 @@ def define_techpack_modules(target, msm_target, variant):
         "//{}/qcom/opensource/securemsm-kernel:{}_qseecom_dlkm".format(SOC_MODULES_REPO_PATH, target),
         "//{}/qcom/opensource/securemsm-kernel:{}_hdcp_qseecom_dlkm".format(SOC_MODULES_REPO_PATH, target),
         "//{}/qcom/opensource/graphics-kernel:{}_msm_kgsl".format(SOC_MODULES_REPO_PATH, target),
+        "//{}/qcom/opensource/display-drivers:{}_msm_drm".format(SOC_MODULES_REPO_PATH, target),
         "//{}/xiaomi/touch:{}_xiaomi-touch".format(SOC_MODULES_REPO_PATH, target),
         "//{}/xiaomi/touch:{}_fts_touch_spi".format(SOC_MODULES_REPO_PATH, target),
         "//{}/xiaomi/fingerprint:{}_goodix_fod".format(SOC_MODULES_REPO_PATH, target),
