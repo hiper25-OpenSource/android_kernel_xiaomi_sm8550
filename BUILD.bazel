@@ -25,12 +25,13 @@ load(
     "define_canoe_tuivm",
 )
 load(":kleaf-scripts/targets/canoe_vms.bzl", "define_canoe_vms")
+load(":kleaf-scripts/targets/kalama.bzl", "define_kalama")
 load(
     ":kleaf-scripts/targets/parrot.bzl",
     "define_parrot",
     "define_parrot_tuivm",
 )
-load(":kleaf-scripts/targets/pebble_le.bzl", "define_pebble_le")
+#load(":kleaf-scripts/targets/pebble_le.bzl", "define_pebble_le")
 load(
     ":kleaf-scripts/targets/sun.bzl",
     "define_sun",
@@ -321,13 +322,17 @@ devicetree_library(
 
 devicetree_library(
     name = "dt_includes",
-    visibility = [":__pkg__"],
+    visibility = [
+        "//vendor/xiaomi/sm8550-devicetrees:__pkg__",
+    ],
     deps = [
         # do not sort
         ":dt_includes_overrides",
         "//common:dtc_includes_aarch64",
     ],
 )
+
+define_kalama()
 
 define_sun()
 
@@ -357,7 +362,7 @@ define_art_oemvm()
 
 define_art_vms()
 
-define_pebble_le()
+#define_pebble_le()
 
 #define_vienna()
 
